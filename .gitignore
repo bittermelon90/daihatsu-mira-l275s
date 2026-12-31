@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+cars/mira_l275s/build/
+cars/mira_l275s/sound/
